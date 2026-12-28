@@ -1,0 +1,10 @@
+# Both are their own GitHub repos — don't nest them here
+studio-portal-api/
+studio-portal-web/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
